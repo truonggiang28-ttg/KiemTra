@@ -13,4 +13,15 @@ object QuyTacDon_2313{
             else -> "Khong hop le"
         }
     }
+    fun tinhTien_2313(soLuong: Int): Int {
+        return soLuong * 10000
+    }
+
+    fun dinhDangTien_2313(tien: Int): String {
+        return String.format(
+            java.util.Locale.US,
+            "%,d",
+            tien
+        ).replace(",", ".") + "đ"
+    }
 }
